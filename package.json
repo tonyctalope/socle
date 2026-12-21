@@ -22,7 +22,7 @@
     "@modelcontextprotocol/server": "^2.5.0",
     "@resvg/resvg-wasm": "^2.6.2",
     "esbuild": "^0.28.2",
-    "hono": "^4.13.23",
+    "hono": "^5.0.2",
     "openid-client": "^6.9.1",
     "quickjs-emscripten-core": "^0.32.0",
     "react": "^19.3.1",
